@@ -1,0 +1,7 @@
+{% load i18n %}
+<h2>{% blocktrans with username=user_obj.username %}Update profile for {{ username }}{% endblocktrans %}</h2>
+<form method="post" enctype="multipart/form-data">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button type="submit">{% trans "Save" %}</button>
+</form>

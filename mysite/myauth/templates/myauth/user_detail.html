@@ -1,0 +1,12 @@
+{% load i18n %}
+<h2>{{ user_obj.username }}{% trans "'s profile" %}</h2>
+{% if user_obj.profile.avatar %}
+  <img src="{{ user_obj.profile.avatar.url }}" height="150">
+{% else %}
+  <p>{% trans "No avatar." %}</p>
+{% endif %}
+<p>{{ user_obj.profile.bio }}</p>
+{% if request.user.is_staff or request.user == user_obj %}
+  <a href="{% url 'myauth:user-update' user_obj.pk %}">{% trans "Update profile" %}</a>
+{% endif %}
+<a href="{% url 'myauth:users-list' %}">{% trans "Back to all users" %}</a>

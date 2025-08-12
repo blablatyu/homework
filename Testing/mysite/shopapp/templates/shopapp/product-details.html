@@ -1,0 +1,28 @@
+  {% extends 'shopapp/base.html' %}
+{% load i18n %}
+
+{% block title %}
+  {% blocktrans %}Product #{{ object.pk }}{% endblocktrans %}
+{% endblock %}
+
+{% block body %}
+  <h1>{% blocktrans %}Product #{{ object.pk }}{% endblocktrans %}</h1>
+
+  <ul>
+    <li><strong>{% trans "Name" %}:</strong> {{ object.name }}</li>
+    <li><strong>{% trans "Description" %}:</strong> {{ object.description }}</li>
+    <li><strong>{% trans "Price" %}:</strong> {{ object.price }}</li>
+    <li><strong>{% trans "Discount" %}:</strong> {{ object.discount }}%</li>
+    <li><strong>{% trans "Archived" %}:</strong> {{ object.archived }}</li>
+  </ul>
+
+  {% with count=object.orders.count %}
+    {% blocktrans count count=count %}
+      This product has {{ count }} order.
+    {% plural %}
+      This product has {{ count }} orders.
+    {% endblocktrans %}
+  {% endwith %}
+
+  <p><a href="{% url 'shopapp:products_list' %}">{% trans "Back to product list" %}</a></p>
+{% endblock %}

@@ -1,0 +1,165 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+
+# --- Product Detail ---
+msgid "Product #%(pk)s"
+msgstr "Продукт №%(pk)s"
+
+msgid "Name"
+msgstr "Название"
+
+msgid "Description"
+msgstr "Описание"
+
+msgid "Price"
+msgstr "Цена"
+
+msgid "Discount"
+msgstr "Скидка"
+
+msgid "Archived"
+msgstr "Архивировано"
+
+msgid "This product has %(count)s order."
+msgid_plural "This product has %(count)s orders."
+msgstr[0] "У этого продукта %(count)s заказ"
+msgstr[1] "У этого продукта %(count)s заказа"
+msgstr[2] "У этого продукта %(count)s заказов"
+
+msgid "Back to product list"
+msgstr "Назад к списку товаров"
+
+# --- Products List ---
+msgid "Products list"
+msgstr "Список продуктов"
+
+msgid "Products:"
+msgstr "Продукты:"
+
+msgid "No products yet"
+msgstr "Пока нет продуктов"
+
+msgid "Create a new product"
+msgstr "Создать новый продукт"
+
+msgid "no discount"
+msgstr "без скидки"
+
+# --- Product Form / Update / Archive ---
+msgid "Create product"
+msgstr "Создать продукт"
+
+msgid "Update product"
+msgstr "Обновить продукт"
+
+msgid "Update"
+msgstr "Обновить"
+
+msgid "Create"
+msgstr "Создать"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Back to products list"
+msgstr "Назад к списку продуктов"
+
+msgid "Back to product"
+msgstr "Назад к продукту"
+
+msgid "Back to product #%(pk)s"
+msgstr "Назад к продукту №%(pk)s"
+
+msgid "Confirm archive %(name)s"
+msgstr "Подтвердите архивирование %(name)s"
+
+msgid "Are you sure you want to archive %(name)s?"
+msgstr "Вы уверены, что хотите архивировать %(name)s?"
+
+msgid "Archive"
+msgstr "Архивировать"
+
+# --- Orders ---
+msgid "Orders list"
+msgstr "Список заказов"
+
+msgid "Orders:"
+msgstr "Заказы:"
+
+msgid "Details #%(pk)s"
+msgstr "Детали №%(pk)s"
+
+msgid "Order by"
+msgstr "Заказ от"
+
+msgid "Promocode"
+msgstr "Промокод"
+
+msgid "Delivery address"
+msgstr "Адрес доставки"
+
+msgid "Product in order:"
+msgstr "Продукты в заказе:"
+
+msgid "No orders yet"
+msgstr "Пока нет заказов"
+
+msgid "Back to orders"
+msgstr "Назад к заказам"
+
+msgid "for"
+msgstr "за"
+
+# --- Groups ---
+msgid "Groups List"
+msgstr "Список групп"
+
+msgid "Groups:"
+msgstr "Группы:"
+
+msgid "No groups yet"
+msgstr "Пока нет групп"
+
+# --- Shop Index ---
+msgid "Shop Index"
+msgstr "Главная магазина"
+
+msgid "Hello Shop Index!"
+msgstr "Добро пожаловать в магазин!"
+
+msgid "Lucky product!"
+msgstr "Удачный продукт!"
+
+msgid "No products here"
+msgstr "Здесь пока нет продуктов"
+
+msgid "Time running"
+msgstr "Время работы"
+
+# --- User Profile ---
+msgid "'s profile"
+msgstr " — профиль"
+
+msgid "Update profile"
+msgstr "Обновить профиль"
+
+msgid "Update profile for %(username)s"
+msgstr "Обновить профиль для %(username)s"
+
+msgid "No avatar."
+msgstr "Аватар отсутствует."
+
+msgid "Back to all users"
+msgstr "Назад ко всем пользователям"
+
+msgid "All users"
+msgstr "Все пользователи"
+
+# --- Language Switcher ---
+msgid "Select language"
+msgstr "Выберите язык"
+
+msgid "Change language"
+msgstr "Сменить язык"

@@ -1,0 +1,13 @@
+[
+  {
+    "model": "shopapp.order",
+    "pk": 1,
+    "fields": {
+      "delivery_address": "Fixture Address",
+      "promocode": "FIXTURE123",
+      "created_at": "2025-06-25T00:00:00Z",
+      "user": 1,
+      "products": [1]
+    }
+  }
+]

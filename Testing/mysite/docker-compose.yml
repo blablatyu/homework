@@ -1,0 +1,12 @@
+services:
+  web:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+    environment:
+      DJANGO_DEBUG: "1"
+      DJANGO_SECRET_KEY: "dev-key"
+      ALLOWED_HOSTS: "127.0.0.1,localhost,147.45.215.200"
+    restart: always

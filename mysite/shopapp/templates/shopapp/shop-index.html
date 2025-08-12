@@ -1,0 +1,31 @@
+{% extends 'shopapp/base.html' %}
+{% load i18n %}
+
+{% block title %}
+  {% trans "Shop Index" %}
+{% endblock %}
+
+{% block body %}
+  <h1>{% trans "Hello Shop Index!" %}</h1>
+
+  <div>
+    <ul>
+      {% for name, price in products %}
+        <li>{{ name }} ({{ name|length }}) {% trans "for" %} ${{ price }}</li>
+        {% if name|length_is:'7' %}
+          <span>{% trans "Lucky product!" %}</span>
+        {% endif %}
+      {% empty %}
+        {% trans "No products here" %}
+      {% endfor %}
+    </ul>
+  </div>
+
+  <div>
+    {% trans "Time running" %}: {{ time_running }}
+  </div>
+
+  <div>
+    {% lorem 3 p random %}
+  </div>
+{% endblock %}

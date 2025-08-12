@@ -1,0 +1,14 @@
+[
+  {
+    "model": "shopapp.product",
+    "pk": 1,
+    "fields": {
+      "name": "Fixture Product",
+      "description": "",
+      "price": "123.45",
+      "discount": 0,
+      "created_at": "2025-06-25T00:00:00Z",
+      "archived": false
+    }
+  }
+]

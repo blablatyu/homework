@@ -1,0 +1,27 @@
+{% extends 'shopapp/base.html' %}
+{% load i18n %}
+
+{% block title %}
+  {% blocktrans with pk=object.pk %}Order #{{ pk }} details{% endblocktrans %}
+{% endblock %}
+
+{% block body %}
+  <h1>{% blocktrans with pk=object.pk %}Order #{{ pk }}{% endblocktrans %}</h1>
+  <div>
+    <p>{% trans "Order by" %} {% firstof object.user.first_name object.user.username %}</p>
+    <p>{% trans "Promocode" %}: <code>{{ object.promocode }}</code></p>
+    <p>{% trans "Delivery address" %}: {{ object.delivery_address }}</p>
+    <div>
+      {% trans "Product in order:" %}
+      <ul>
+        {% for product in object.products.all %}
+          <li>{{ product.name }} {% trans "for" %} ${{ product.price }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+
+  <div>
+    <a href="{% url 'shopapp:orders_list' %}">{% trans "Back to orders" %}</a>
+  </div>
+{% endblock %}
